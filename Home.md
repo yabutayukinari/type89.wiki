@@ -21,3 +21,5 @@ Welcome to the type89 wiki!
 
 ## デザインがダサい
 - つらい
+
+## User編集権限チェック
