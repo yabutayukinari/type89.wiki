@@ -23,3 +23,4 @@ Welcome to the type89 wiki!
 - つらい
 
 ## User編集権限チェック
+- 現在は全てを変更可能状態。
